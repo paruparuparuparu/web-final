@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>영화 원작 도서 찾기 - 무비로그</title>
+  <link rel="stylesheet" href="../../common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="plus-nav">
+      <a href="../../index.html">🎬 무비로그</a>
+      <a href="../../index.html">보드</a>
+      <a href="../../boxoffice.html">박스오피스</a>
+      <a href="./index.html">내 플러스원</a>
+      <a href="../../pages.html">동료 페이지</a>
+      <a href="../../about.html">고지</a>
+    </nav>
+  </header>
+
+  <main class="book-container">
+
+    <h1>영화 원작 도서 찾기</h1>
+
+    <p>
+      영화 제목을 검색하여 원작 및 관련 도서의
+      제목, 저자, 출판사 정보를 확인해 보세요.
+    </p>
+
+    <form id="searchForm" class="search-form">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="영화 제목 입력 (예: Harry Potter)"
+        required
+      >
+      <button type="submit">검색</button>
+    </form>
+
+    <p id="status" role="status">
+      영화 제목을 입력해 주세요.
+    </p>
+
+    <section id="bookList" class="book-grid"></section>
+
+  </main>
+
+  <footer class="book-footer">
+    <p>도서 정보 제공: Google Books API</p>
+    <p>검색 결과에는 원작 이외의 관련 도서가 포함될 수 있습니다.</p>
+    <a href="../../index.html">무비로그 메인으로 돌아가기</a>
+  </footer>
+
+  <script src="keys.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

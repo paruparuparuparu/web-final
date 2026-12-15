@@ -1,0 +1,159 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: #222;
+  font-family: "Malgun Gothic", sans-serif;
+}
+
+.plus-nav {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.plus-nav a {
+  color: #222;
+  text-decoration: none;
+}
+
+.plus-nav a:first-child {
+  font-weight: bold;
+  margin-right: auto;
+}
+
+.plus-nav a:hover {
+  color: #3459c5;
+}
+
+.book-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search-form button {
+  padding: 12px 28px;
+  background: #263b60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background: #3459c5;
+}
+
+#status {
+  color: #666;
+  margin: 20px 0;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.book-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px #00000015;
+}
+
+.book-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  background: #f0f0f0;
+  border-radius: 6px;
+}
+
+.book-card h3 {
+  font-size: 17px;
+  margin: 12px 0;
+}
+
+.book-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.book-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #3459c5;
+}
+
+.book-footer {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  border-top: 1px solid #ddd;
+  color: #777;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .book-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .book-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .book-card img {
+    height: 180px;
+  }
+
+  .plus-nav {
+    gap: 12px;
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+}

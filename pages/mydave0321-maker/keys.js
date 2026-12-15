@@ -1,0 +1,4 @@
+
+const KEYS = {
+  BOOKS_KEY: "YOUR_GOOGLE_BOOKS_API_KEY"
+};
