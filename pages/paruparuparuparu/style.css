@@ -1,3 +1,6 @@
+.region-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 20px 0; }
+.region-picker label { font-weight: 700; }
+.region-picker select { font: inherit; padding: 10px 16px; min-width: 190px; max-width: 100%; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
 .result { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit,minmax(min(240px,100%),1fr)); }
 .result article { padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
 .result article h2 { font-size: 1.1rem; }
